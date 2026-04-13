@@ -52,7 +52,7 @@ const summaryItems = [
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gray-100">
+    <main className="flex">
       <div className="flex flex-col md:flex-row w-full max-w-[736px] bg-white md:rounded-3xl shadow-xl md:shadow-2xl md:shadow-cobalt-blue/10 overflow-hidden">
         <section className="flex flex-col items-center justify-center bg-gradient-to-b from-light-slate-blue to-light-royal-blue text-center p-8 pb-10 rounded-b-3xl md:rounded-3xl md:w-1/2">
           <h2 className="text-lg md:text-xl text-light-lavender font-medium mb-6">

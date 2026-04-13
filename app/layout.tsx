@@ -20,7 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${hankenGrotesk.variable} font-grotesk antialiased`}>
+      <body className={`${hankenGrotesk.variable} font-grotesk antialiased min-h-screen flex items-center justify-center bg-gray-100`}>
         {children}
       </body>
     </html>
